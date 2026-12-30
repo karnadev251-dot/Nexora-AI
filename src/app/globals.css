@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+:root {
+  --nx-forest: #063B2B; --nx-emerald: #10A875; --nx-gold: #D9AD50; --nx-ivory: #F7F5EC;
+  --nx-mint: #E6F3EC; --nx-sage: #A8C8B5; --nx-charcoal: #202B26; --nx-white: #FFFFFF;
+  --nx-border: #E5E7E3; --nx-danger: #B94B48;
+  --nx-radius-sm: 8px; --nx-radius-md: 12px; --nx-radius-lg: 18px; --nx-radius-xl: 24px;
+  --nx-shadow-card: 0 4px 18px rgba(6, 59, 43, 0.06);
+  --nx-transition: 200ms ease;
+}
+body { background: var(--nx-ivory); color: var(--nx-charcoal); font-family: var(--font-inter), Inter, sans-serif; }
+
+@layer components {
+  .nx-sidebar { background: var(--nx-forest); color: var(--nx-white); }
+  .nx-card { background: var(--nx-white); border: 1px solid var(--nx-border); border-radius: var(--nx-radius-lg); box-shadow: var(--nx-shadow-card); }
+  .nx-button-primary { display: inline-block; padding: 12px 20px; background: var(--nx-forest); color: var(--nx-white); border-radius: var(--nx-radius-md); transition: var(--nx-transition); }
+  .nx-button-primary:hover { background: var(--nx-emerald); }
+}
+:focus-visible { outline: 3px solid var(--nx-gold); outline-offset: 2px; }
